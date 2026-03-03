@@ -1,0 +1,1103 @@
+[
+  {
+    "id": 1,
+    "name": "Universidad del Atlántico",
+    "type": "Publica",
+    "city": "Barranquilla",
+    "barrio": "Centro",
+    "address": "Carrera 30 # 8-49",
+    "phone": "+57 605 3133640",
+    "email": "contacto@ulatlantico.edu.co",
+    "website": "https://www.uniatlantico.edu.co",
+    "careers": [
+      {
+        "name": "Derecho",
+        "price": 500000
+      },
+      {
+        "name": "Administración",
+        "price": 450000
+      },
+      {
+        "name": "Ingeniería Civil",
+        "price": 600000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "María López",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buena oferta académica y campus central amplio."
+      },
+      {
+        "author": "Dr. Juan Pérez",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Investigación creciente en varias áreas."
+      },
+      {
+        "author": "Ana Gómez",
+        "role": "Egresada",
+        "rating": 5,
+        "text": "Excelentes oportunidades de empleo después de graduarme."
+      },
+      {
+        "author": "Pablo Rojas",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Mucho tráfico para llegar al campus, pero buenos laboratorios."
+      },
+      {
+        "author": "Sofía Martínez",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "La biblioteca es impresionante y está bien equipada."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Universidad del Norte",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Norte",
+    "address": "Km 5 Vía Puerto Colombia",
+    "phone": "+57 605 3509500",
+    "email": "contacto@uninorte.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería de Sistemas",
+        "price": 3000000
+      },
+      {
+        "name": "Medicina",
+        "price": 4500000
+      },
+      {
+        "name": "Comunicación Social",
+        "price": 2200000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Luisa Gómez",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Excelentes laboratorios y vida estudiantil."
+      },
+      {
+        "author": "Dr. Alberto Ruiz",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Alto enfoque en la calidad docente."
+      },
+      {
+        "author": "Marcos Vela",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Campus muy limpio y seguro, pero las matrículas son altas."
+      },
+      {
+        "author": "Lucía Fernández",
+        "role": "Graduada",
+        "rating": 5,
+        "text": "Los intercambios internacionales me cambiaron la vida."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Universidad Autónoma del Caribe",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Centro",
+    "address": "Calle 84 # 53A-31",
+    "phone": "+57 605 3966980",
+    "email": "contacto@uniautonoma.edu.co",
+    "website": "https://www.uac.edu.co",
+    "careers": [
+      {
+        "name": "Contaduría",
+        "price": 2100000
+      },
+      {
+        "name": "Psicología",
+        "price": 2400000
+      },
+      {
+        "name": "Negocios Internacionales",
+        "price": 2700000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Carlos Mendoza",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Buen profesorado, necesita mejorar laboratorios."
+      },
+      {
+        "author": "Dra. Helena Ruiz",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Relación cercana con estudiantes."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Universidad Libre Seccional Barranquilla",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Centro",
+    "address": "Calle 45 #53-58",
+    "phone": "+57 605 3140280",
+    "email": "comunicaciones@unilibre.edu.co",
+    "website": "https://www.unilibre.edu.co",
+    "careers": [
+      {
+        "name": "Derecho",
+        "price": 2500000
+      },
+      {
+        "name": "Ingeniería",
+        "price": 3200000
+      },
+      {
+        "name": "Comunicación",
+        "price": 2000000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Andrés Torres",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Tradición académica y buena oferta jurídica."
+      },
+      {
+        "author": "Mónica Salas",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Calidad docente sólida en derecho."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Universidad Simón Bolívar",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Riomar",
+    "address": "Cra 51 #76-222",
+    "phone": "+57 605 3444333",
+    "email": "contacto@unisimon.edu.co",
+    "website": "https://www.usb.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería Industrial",
+        "price": 3200000
+      },
+      {
+        "name": "Diseño",
+        "price": 2300000
+      },
+      {
+        "name": "Economía",
+        "price": 2600000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Paula Benítez",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Ambiente moderno y buenas prácticas."
+      },
+      {
+        "author": "Prof. Carlos Ruiz",
+        "role": "Profesor",
+        "rating": 3,
+        "text": "Necesita mayor inversión en investigación."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Corporación Universitaria Americana",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Metropolitana",
+    "address": "Calle 84 #62-33",
+    "phone": "+57 605 3851027",
+    "email": "comunicacionesbq@americana.edu.co",
+    "website": "https://www.uniamericana.edu.co",
+    "careers": [
+      {
+        "name": "Administración",
+        "price": 2000000
+      },
+      {
+        "name": "Ingeniería de Sistemas",
+        "price": 3000000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Esteban R",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Recomendable para programas técnicos."
+      },
+      {
+        "author": "Dra. Laura M",
+        "role": "Profesora",
+        "rating": 3,
+        "text": "Interacción con la comunidad local."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Universidad Tecnológica del Caribe",
+    "type": "Publica",
+    "city": "Barranquilla",
+    "barrio": "Norte",
+    "address": "Avenida del Río #120",
+    "phone": "+57 605 4001000",
+    "website": "https://www.unitec.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería de Sistemas",
+        "price": 650000
+      },
+      {
+        "name": "Ingeniería Electrónica",
+        "price": 720000
+      },
+      {
+        "name": "Tecnología Ambiental",
+        "price": 550000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Juliana Cruz",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buen enfoque práctico en las ingenierías."
+      },
+      {
+        "author": "Dr. Rafael Gómez",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Colaboración activa con la industria local."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Institución Universitaria Bellavista",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Riomar",
+    "address": "Calle 10 #45-30",
+    "phone": "+57 605 4123456",
+    "website": "https://www.bellavista.edu.co",
+    "careers": [
+      {
+        "name": "Psicología",
+        "price": 2400000
+      },
+      {
+        "name": "Trabajo Social",
+        "price": 2000000
+      },
+      {
+        "name": "Comunicación",
+        "price": 2000000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sofía Martínez",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Profesores comprometidos y buen acompañamiento."
+      },
+      {
+        "author": "Prof. Andrés Villa",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Buen plan de estudios en humanidades."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Universidad Pedagógica de Barranquilla",
+    "type": "Publica",
+    "city": "Barranquilla",
+    "barrio": "Centro",
+    "address": "Calle 60 #20-10",
+    "phone": "+57 605 4223344",
+    "website": "https://www.upb.edu.co",
+    "careers": [
+      {
+        "name": "Pedagogía Infantil",
+        "price": 350000
+      },
+      {
+        "name": "Educación Física",
+        "price": 380000
+      },
+      {
+        "name": "Lenguas",
+        "price": 400000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Marta León",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Excelente formación para docentes."
+      },
+      {
+        "author": "Dr. Ernesto Salcedo",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Fuerte vínculo con escuelas locales."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Escuela Superior de Ciencias Aplicadas",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Metropolitana",
+    "address": "Transversal 12 #33-77",
+    "phone": "+57 605 4332211",
+    "website": "https://www.escuela-superior.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería Química",
+        "price": 3100000
+      },
+      {
+        "name": "Biotecnología",
+        "price": 3000000
+      },
+      {
+        "name": "Farmacia",
+        "price": 2900000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Diego Solano",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buenas prácticas en laboratorio y convenios."
+      },
+      {
+        "author": "Dra. Paola Nieto",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Enfoque aplicado y proyectos reales."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Centro Universitario Caribeño",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Norte",
+    "address": "Calle 100 #10-50",
+    "phone": "+57 605 4556677",
+    "website": "https://www.cuc.edu.co",
+    "careers": [
+      {
+        "name": "Negocios Internacionales",
+        "price": 2700000
+      },
+      {
+        "name": "Marketing",
+        "price": 2200000
+      },
+      {
+        "name": "Ingeniería de Sistemas",
+        "price": 3000000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Laura P",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Clases buenas, pero es necesario ampliar recursos."
+      },
+      {
+        "author": "Prof. Miguel Herrera",
+        "role": "Profesor",
+        "rating": 3,
+        "text": "Trabajamos en actualización curricular."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Universidad Marítima de la Costa",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Riomar",
+    "address": "Muelle Central #1",
+    "phone": "+57 605 4778899",
+    "website": "https://www.umc.edu.co",
+    "careers": [
+      {
+        "name": "Náutica",
+        "price": 3500000
+      },
+      {
+        "name": "Logística Marítima",
+        "price": 3200000
+      },
+      {
+        "name": "Ingeniería Naval",
+        "price": 3600000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Gabriel Ortiz",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Muy especializada y con buenas prácticas en puerto."
+      },
+      {
+        "author": "Capitán Luis R",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Vinculación directa con la industria marítima."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Instituto Superior del Caribe",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Metropolitana",
+    "address": "Avenida 2 #22-11",
+    "phone": "+57 605 4889900",
+    "website": "https://www.isc.edu.co",
+    "careers": [
+      {
+        "name": "Técnico en Sistemas",
+        "price": 1800000
+      },
+      {
+        "name": "Administración de Empresas",
+        "price": 2000000
+      },
+      {
+        "name": "Hotelería",
+        "price": 1700000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Verónica G",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Programas prácticos, foco técnico."
+      },
+      {
+        "author": "Prof. Daniel O",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Buena relación con empresas locales."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Universidad de Ciencias y Artes del Caribe",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Centro",
+    "address": "Calle 50 #30-20",
+    "phone": "+57 605 4990011",
+    "website": "https://www.ucac.edu.co",
+    "careers": [
+      {
+        "name": "Artes Visuales",
+        "price": 2200000
+      },
+      {
+        "name": "Diseño Gráfico",
+        "price": 2400000
+      },
+      {
+        "name": "Música",
+        "price": 2300000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Lucía R",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Ambiente creativo y talleres bien equipados."
+      },
+      {
+        "author": "Prof. Jaime C",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Buen apoyo a proyectos artísticos."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Politécnico de Barranquilla",
+    "type": "Publica",
+    "city": "Barranquilla",
+    "barrio": "Norte",
+    "address": "Transversal 7 #88-10",
+    "phone": "+57 605 4112233",
+    "website": "https://www.poli.edu.co",
+    "careers": [
+      {
+        "name": "Tecnología Electrónica",
+        "price": 680000
+      },
+      {
+        "name": "Mecánica Industrial",
+        "price": 700000
+      },
+      {
+        "name": "Automatización",
+        "price": 690000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Ricardo N",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Formación técnica sólida y talleres activos."
+      },
+      {
+        "author": "Ing. Sofía P",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Buena empleabilidad de egresados."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Academia de Innovación Caribe",
+    "type": "Privada",
+    "city": "Barranquilla",
+    "barrio": "Norte",
+    "address": "Calle 110 #5-60",
+    "phone": "+57 605 4221100",
+    "website": "https://www.aic.edu.co",
+    "careers": [
+      {
+        "name": "Emprendimiento",
+        "price": 2500000
+      },
+      {
+        "name": "Desarrollo Web",
+        "price": 2800000
+      },
+      {
+        "name": "Data Science",
+        "price": 3200000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Marcos V",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Metodología moderna y proyectos reales."
+      },
+      {
+        "author": "Dra. Elena T",
+        "role": "Profesora",
+        "rating": 5,
+        "text": "Muy buen ecosistema de innovación."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Universidad Nacional de Colombia (Sede Bogotá)",
+    "type": "Publica",
+    "city": "Bogotá",
+    "barrio": "Ciudad Universitaria",
+    "address": "Calle 45 #26-85",
+    "phone": "+57 1 3165000",
+    "email": "contacto@unal.edu.co",
+    "careers": [
+      {
+        "name": "Derecho",
+        "price": 500000
+      },
+      {
+        "name": "Medicina",
+        "price": 800000
+      },
+      {
+        "name": "Ingeniería",
+        "price": 700000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Ana C",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Amplia oferta académica y recursos."
+      },
+      {
+        "author": "Dr. Pedro L",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Investigación de alto nivel."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Universidad de Antioquia",
+    "type": "Publica",
+    "city": "Medellín",
+    "barrio": "Laureles",
+    "address": "Calle 67 #53-108",
+    "phone": "+57 4 2195000",
+    "email": "contacto@udea.edu.co",
+    "careers": [
+      {
+        "name": "Medicina",
+        "price": 800000
+      },
+      {
+        "name": "Ingeniería",
+        "price": 700000
+      },
+      {
+        "name": "Artes",
+        "price": 450000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Sara V",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Tradición académica y buenas oportunidades."
+      },
+      {
+        "author": "Dr. Carlos M",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Fuerte investigación regional."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Universidad del Valle",
+    "type": "Publica",
+    "city": "Cali",
+    "barrio": "San Fernando",
+    "address": "Calle 13 #100-00",
+    "phone": "+57 602 3212100",
+    "email": "quejasyreclamos@correounivalle.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería",
+        "price": 700000
+      },
+      {
+        "name": "Ciencias Sociales",
+        "price": 450000
+      },
+      {
+        "name": "Salud Pública",
+        "price": 650000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Jorge T",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buen ambiente y proyectos comunitarios."
+      },
+      {
+        "author": "Dra. Marta Q",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Compromiso con la región."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Universidad de Cartagena",
+    "type": "Publica",
+    "city": "Cartagena",
+    "barrio": "Centro",
+    "address": "Calle del Instituto 36",
+    "phone": "+57 5 6610000",
+    "website": "https://www.unicartagena.edu.co",
+    "careers": [
+      {
+        "name": "Historia",
+        "price": 380000
+      },
+      {
+        "name": "Derecho",
+        "price": 500000
+      },
+      {
+        "name": "Ingeniería Civil",
+        "price": 600000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Rosa P",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buena vinculación con la ciudad histórica."
+      },
+      {
+        "author": "Dr. Mario S",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Interacción con el sector público."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Universidad Industrial de Santander (UIS)",
+    "type": "Publica",
+    "city": "Bucaramanga",
+    "barrio": "Girón",
+    "address": "Carrera 27 #9-11",
+    "phone": "+57 607 6344000",
+    "email": "atencionalciudadano@uis.edu.co",
+    "website": "https://www.uis.edu.co",
+    "careers": [
+      {
+        "name": "Ingeniería",
+        "price": 700000
+      },
+      {
+        "name": "Administración",
+        "price": 450000
+      },
+      {
+        "name": "Ciencias Básicas",
+        "price": 500000
+      }
+    ],
+    "reviews": [
+      {
+        "author": "Luis F",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buena formación técnica y científica."
+      },
+      {
+        "author": "Dra. Patricia R",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Innovación y proyectos aplicados."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Universidad Distrital Francisco José de Caldas",
+    "type": "Publica",
+    "city": "Bogotá",
+    "phone": "+57 601 3239300",
+    "email": "reclamos@udistrital.edu.co",
+    "email": "rectoria@udistrital.edu.co; atencion@udistrital.edu.co",
+    "website": "https://www.udistrital.edu.co",
+    "careers": [
+      {"name": "Ingeniería","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Derecho","price":"0 – 2 500 000 COP (según estrato)"},
+      {"name": "Arquitectura","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Enfermería","price":"0 – 2 500 000 COP (según estrato)"},
+      {"name": "Ciencias Sociales","price":"0 – 2 000 000 COP (según estrato)"}
+    ],
+    "reviews": [
+      {
+        "author": "Juan Carlos Rodríguez",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Buena universidad pero los horarios son muy rígidos y difícil cambiar de grupo."
+      },
+      {
+        "author": "Dra. Sofía Martínez",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Institución con gran compromiso académico."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Universidad Católica Luis Amigó",
+    "type": "Privada",
+    "city": "Medellín",
+    "phone": "+57 604 4487666",
+    "email": "ucatolicaluisamigo@amigo.edu.co",
+    "email": "ucatolicaluisamigo@amigo.edu.co; ocri@amigo.edu.co",
+    "website": "https://www.ucatolicaluisamigo.edu.co",
+    "careers": [
+      {"name": "Administración de Empresas","price":"4 000 000 – 6 000 000 COP"},
+      {"name": "Ingeniería","price":"5 000 000 – 7 000 000 COP"},
+      {"name": "Psicología","price":"4 500 000 – 6 500 000 COP"},
+      {"name": "Derecho","price":"4 500 000 – 6 000 000 COP"},
+      {"name": "Comunicación","price":"4 000 000 – 5 500 000 COP"},
+      {"name": "Ciencias Sociales","price":"varía por programa"}
+    ],
+    "reviews": [
+      {
+        "author": "Carlos Andrés Tobón",
+        "role": "Egresado",
+        "rating": 3,
+        "text": "Buena formación pero hay poco apoyo para prácticas empresariales."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Universidad Piloto de Colombia",
+    "type": "Privada",
+    "city": "Bogotá",
+    "phone": "+57 601 3322900",
+    "email": "admisiones@unipiloto.edu.co",
+    "email": "admisiones@unipiloto.edu.co; asistenteadminmercadeo@unipiloto.edu.co",
+    "website": "https://www.unipiloto.edu.co",
+    "careers": [
+      {"name": "Arquitectura","price":"7 000 000 – 8 500 000 COP"},
+      {"name": "Ingeniería Civil","price":"7 000 000 – 8 000 000 COP"},
+      {"name": "Ingeniería de Sistemas","price":"6 500 000 – 7 500 000 COP"},
+      {"name": "Ingeniería Mecatrónica","price":"7 000 000 – 8 000 000 COP"},
+      {"name": "Administración de Empresas","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Diseño Gráfico","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Psicología","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Marketing","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Economía","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Contaduría","price":"5 500 000 – 6 500 000 COP"}
+    ],
+    "reviews": [
+      {
+        "author": "Martina García López",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Buena variedad de programas pero la biblioteca necesita actualizarse."
+      },
+      {
+        "author": "Prof. Luis Ángel Moreno",
+        "role": "Profesor",
+        "rating": 4,
+        "text": "Comunidad académica muy activa y colaborativa."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Universidad Libre",
+    "type": "Privada",
+    "city": "Bogotá",
+    "phone": "+57 1 382 1000",
+    "email": "comunicaciones@unilibre.edu.co",
+    "website": "https://www.unilibre.edu.co",
+    "careers": [
+      {"name": "Derecho","price":"5 000 000 – 7 000 000 COP"},
+      {"name": "Administración","price":"4 500 000 – 6 000 000 COP"},
+      {"name": "Psicología","price":"5 000 000 – 6 500 000 COP"},
+      {"name": "Ingeniería","price":"5 500 000 – 7 000 000 COP"},
+      {"name": "Ciencias Sociales","price":"4 000 000 – 5 500 000 COP"}
+    ],
+    "reviews": [
+      {
+        "author": "Diego Roberto Reyes",
+        "role": "Estudiante",
+        "rating": 2,
+        "text": "La ubicación es buena pero los costos son muy altos y el wifi es deficiente."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Universidad del Quindío",
+    "type": "Publica",
+    "city": "Armenia",
+    "phone": "+57 606 7359300",
+    "email": "contactenos@uniquindio.edu.co",
+    "email": "contactenos@uniquindio.edu.co",
+    "website": "https://www.uniquindio.edu.co",
+    "careers": [
+      {"name": "Ingeniería","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Ciencias de la Salud","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Educación","price":"0 – 2 500 000 COP (según estrato)"},
+      {"name": "Administración","price":"0 – 2 500 000 COP (según estrato)"},
+      {"name": "Derecho","price":"0 – 2 500 000 COP (según estrato)"}
+    ],
+    "reviews": [
+      {
+        "author": "Pamela Torrado",
+        "role": "Estudiante",
+        "rating": 5,
+        "text": "Excelente acceso a educación de calidad con precios justos."
+      },
+      {
+        "author": "Prof. Andrés López Soto",
+        "role": "Profesor",
+        "rating": 3,
+        "text": "Buen que hacer social pero falta financiamiento para investigación."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Universidad Nacional Abierta y a Distancia",
+    "type": "Publica",
+    "city": "Bogotá",
+    "phone": "+57 1 3460088",
+    "email": "rectoria@unad.edu.co",
+    "careers": [
+      {"name": "Gestión Comercial","price":"1 500 000 – 2 500 000 COP"},
+      {"name": "Desarrollo de Software","price":"1 800 000 – 2 800 000 COP"},
+      {"name": "Logística","price":"1 500 000 – 2 500 000 COP"},
+      {"name": "Producción Agropecuaria","price":"1 500 000 – 2 500 000 COP"},
+      {"name": "Filosofía","price":"1 200 000 – 2 000 000 COP"},
+      {"name": "Seguridad y Salud en el Trabajo","price":"1 800 000 – 2 800 000 COP"}
+    ],
+    "reviews": [
+      {
+        "author": "Laura María Sánchez",
+        "role": "Estudiante Virtual",
+        "rating": 4,
+        "text": "Plataforma funcional pero a veces hay problemas de conexión y demoras en respuestas."
+      },
+      {
+        "author": "Fernando Blanco Ruiz",
+        "role": "Egresado",
+        "rating": 4,
+        "text": "Muy buena opción para trabajadores que desean estudiar."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Corporación Universitaria Minuto de Dios",
+    "type": "Privada",
+    "city": "Bogotá",
+    "phone": "+57 601 5933004",
+    "email": "rectoria@uniminuto.edu.co",
+    "careers": [
+      {"name": "Ingeniería","price":"4 000 000 – 6 000 000 COP"},
+      {"name": "Administración","price":"3 500 000 – 5 000 000 COP"},
+      {"name": "Psicología","price":"4 000 000 – 6 000 000 COP"},
+      {"name": "Ciencias Sociales","price":"3 500 000 – 5 000 000 COP"},
+      {"name": "Educación","price":"3 000 000 – 4 500 000 COP"}
+    ],
+    "reviews": [
+      {
+        "author": "Miguel Fernando Herrera",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Linda propuesta educativa pero muy cara considerando que es privada."
+      },
+      {
+        "author": "Dra. Patricia González",
+        "role": "Profesora",
+        "rating": 4,
+        "text": "Institución comprometida con la formación integral."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Universidad Católica de Colombia",
+    "type": "Privada",
+    "city": "Bogotá",
+    "phone": "+57 601 4433700",
+    "email": "rectoria@ucatolica.edu.co",
+    "website": "https://www.ucatolica.edu.co/portal/",
+    "careers": [
+      {"name": "Ingeniería","price":"6 000 000 – 7 500 000 COP"},
+      {"name": "Derecho","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Comunicación","price":"5 500 000 – 6 500 000 COP"},
+      {"name": "Psicología","price":"6 000 000 – 7 000 000 COP"},
+      {"name": "Ciencias Sociales","price":"5 000 000 – 6 000 000 COP"}
+    ],
+    "reviews": [
+      {
+        "author": "Valentina Ramírez Cortés",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Excelentes profesores pero los laboratorios necesitan equipos más modernos."
+      },
+      {
+        "author": "Dr. Javier Pinzón",
+        "role": "Profesor",
+        "rating": 5,
+        "text": "Universidad con proyección nacional e internacional."
+      },
+      {
+        "author": "Elena Montoya",
+        "role": "Egresada",
+        "rating": 3,
+        "text": "Buen programa pero el acompañamiento al graduarse es mínimo."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Universidad Colegio Mayor de Cundinamarca",
+    "type": "Publica",
+    "phone": "+57 601 2418800",
+    "email": "contacto@universidadmayor.edu.co",
+    "city": "Bogotá",
+    "careers": [
+      {"name": "Ingeniería","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Derecho","price":"0 – 2 500 000 COP (según estrato)"},
+      {"name": "Arquitectura","price":"0 – 3 000 000 COP (según estrato)"},
+      {"name": "Ciencias Sociales","price":"0 – 2 000 000 COP (según estrato)"}
+    ],
+    "reviews": [
+      {
+        "author": "Rubén Octavio Ossa",
+        "role": "Estudiante",
+        "rating": 4,
+        "text": "Excelente universidad pública pero hay que mejorar la infraestructura de algunas sedes."
+      },
+      {
+        "author": "Catalina Henao",
+        "role": "Estudiante",
+        "rating": 3,
+        "text": "Tiene buena formación pero muy lenta en actualizar contenidos de las asignaturas."
+      }
+    ]
+  }
+]

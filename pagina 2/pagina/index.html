@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buscar Universidades en Colombia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <h1>Buscar universidades</h1>
+        <div class="auth-section">
+          <a href="/dashboard.html" style="color:white;text-decoration:none;margin-right:15px;font-weight:600;" title="Ver Dashboard">📊 Dashboard</a>
+          <div id="user-info" style="display: none;">
+            <span id="user-name"></span>
+            <button id="logout-btn" class="btn-secondary">Cerrar sesión</button>
+          </div>
+          <div id="auth-buttons">
+            <button type="button" id="open-login-btn" class="btn-secondary">Iniciar sesión</button>
+            <button type="button" id="signup-btn" class="btn-secondary">Registrarse</button>
+          </div>
+        </div>
+      </div>
+      <p class="lead">Encuentra universidades por nombre, tipo y ciudad. Datos de ejemplo.</p>
+      <div class="search-area">
+        <div>
+          <div class="card">
+            <input id="search" type="search" placeholder="Buscar por nombre, palabra clave o carrera" aria-label="Buscar universidades" />
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <div class="filters">
+              <select id="filterType" aria-label="Filtrar por tipo">
+                <option value="">Tipo: Todos</option>
+                <option value="Publica">Pública</option>
+                <option value="Privada">Privada</option>
+              </select>
+              <select id="filterBarrio" aria-label="Filtrar por barrio">
+                <option value="">Barrio: Todos</option>
+                <option value="Norte">Norte</option>
+                <option value="Centro">Centro</option>
+                <option value="Riomar">Riomar</option>
+                <option value="Metropolitana">Metropolitana</option>
+              </select>
+              <select id="filterCity" aria-label="Filtrar por ciudad">
+                <option value="">Ciudad: Todas</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="results" class="results"></section>
+  </main>
+
+  <!-- Modal de Autenticación -->
+  <div id="auth-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title">Iniciar sesión</h2>
+      <form id="login-form">
+        <div id="name-field" class="form-group" style="display: none;">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Contraseña:</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit" class="btn-primary">Iniciar sesión</button>
+      </form>
+      <p id="auth-message"></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">- Sugerencia: haz clic en "Ver en mapa" para abrir la ubicación en Google Maps.</div>
+  </footer>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+  
+  <script src="data_local.js" defer></script>
+  <script src="firebase-config.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
